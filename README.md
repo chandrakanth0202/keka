@@ -52,19 +52,26 @@ Compile each program:
 powershell: 
 
 Compile and Run :
+
    javac Problem1.java
+   
    java Problem1
 
 Compile and Run:
    javac Problem2.java
+   
    java Problem2
 
 Compile and Run:
+
    javac Problem3.java
+   
    java Problem3
 
 Compile and Run:
+
    javac Problem4.java
+   
    java Problem4
 
 
