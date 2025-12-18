@@ -45,12 +45,12 @@ Given a predefined list of integers, this program counts how many numbers are di
 ## How to Compile and Run (PowerShell)
 
 Navigate to the project folder:
-```powershell
-cd C:\Users\Chandra\Desktop\CHANDRAKANTH
+  cd C:\Users\Chandra\Desktop\CHANDRAKANTH
 
 Compile each program:
 
-powershell
+powershell: 
+
 Compile and Run :
    javac Problem1.java
    java Problem1
